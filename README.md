@@ -1,5 +1,5 @@
 <img align="left" height="320" width="240" src="https://i.postimg.cc/q7xKKPCV/images-16-removebg-preview.png)](https://postimg.cc/gwrrFBDN)">
-HIII I'm CHARLOTTE. I also go by Charlie, Lotte and Lottie. Other acceptable names are Cam or Camera and any characters I kin, particularly Rosy(malware amy), Amy Rose and Ribbit. I naturally feel very unwelcome, it's why I'm so awkward around new people. My phome is also extremely crappy and cheap so I disconnect a lot lmaoooo. If we don't talk often, that's too bad, you have to ask me to hangout with you for various different reasons depending on my current emotional state. I also don't respond well to small talk (too boring) I'll just stop talking to you after a few messages unless I can find something else to talk about. If I'm dry, we're not close.
+HIII I'm CHARLOTTE. I also go by Charlie, Lotte and Lottie. Other acceptable names are Cam or Camera and any characters I kin, particularly Rosy(malware amy), Amy Rose (sth), Ribbit (tadc) and especially Dee Kennedy (dsaf). I naturally feel veryunwelcome, it's whyy I'm so awkward around new people. My phome is also extremely crappy and cheap so Idisconnectt a lot lmaoooo. If we don't talk often, that's too bad, you have to ask me to hangout with you for various different reasons depending on my current emotional state. I'm generally very tired and might take a nap mid-conversation.
 
 <br>
 
@@ -11,8 +11,7 @@ HIII I'm CHARLOTTE. I also go by Charlie, Lotte and Lottie. Other acceptable nam
 <br>
 
 <p align="right">
- 
-I really love Rewrite Sonic, he is just so cute AUUUUUHH. I don't really talk about my yumes but a few I'm pretty public abouy are Almond Cookie, Royal Margarine Cookie and Harvey(SDV)
+ I really love Rewrite Sonic (platonic yumeship), he is just so cute AUUUUUHH. I don't really talk about my yumes but a few I'm pretty public abouy are Almond Cookie, Royal Margarine Cookie and Harvey(SDV)
 <img align="right" height="320" width="320" src="https://i.postimg.cc/ZqxNNGyk/Rosy-And-Sonic-removebg-preview.png)](https://postimg.cc/gwrrFBD4)">
  
 </p>
